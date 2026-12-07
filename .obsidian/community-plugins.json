@@ -1,13 +1,9 @@
 [
-  "obsidian-vimrc-support",
   "slash-commander",
   "url-into-selection",
   "obsidian-outliner",
   "omnisearch",
   "obsidian-style-settings",
-  "vim-toggle",
-  "obsidian-relative-line-numbers",
-  "vim-mode-status",
   "recent-files-obsidian",
   "obsidian-linter",
   "obsidian-image-toolkit",
@@ -16,15 +12,15 @@
   "editing-toolbar",
   "enchanted-animations",
   "dataview",
-  "3d-graph",
   "obsidian-hover-editor",
   "copilot",
   "slidev",
   "contribution-graph",
   "obsidian-excalidraw-plugin",
-  "templater-obsidian",
   "quickadd",
   "simple-sticky-notes",
   "torch-cursor",
-  "smooth-cursor"
+  "smooth-cursor",
+  "obsidian-latex-suite",
+  "terminal"
 ]

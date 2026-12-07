@@ -92,8 +92,8 @@
     },
     {
       "name": "Template",
-      "id": "templater-obsidian:insert-templater",
-      "action": "templater-obsidian:insert-templater",
+      "id": "templates:insert-template",
+      "action": "templates:insert-template",
       "icon": "book-copy",
       "mode": "any",
       "triggerMode": "anywhere"

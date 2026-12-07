@@ -8,23 +8,6 @@
       "key": "M"
     }
   ],
-  "vim-toggle:toggle-vim": [
-    {
-      "modifiers": [
-        "Mod",
-        "Alt"
-      ],
-      "key": "V"
-    }
-  ],
-  "editing-toolbar:ai-inline-completion": [
-    {
-      "modifiers": [
-        "Mod"
-      ],
-      "key": "J"
-    }
-  ],
   "torch-cursor:toggle": [
     {
       "modifiers": [
