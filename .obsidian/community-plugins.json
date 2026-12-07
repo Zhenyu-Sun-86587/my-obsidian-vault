@@ -8,7 +8,6 @@
   "obsidian-linter",
   "obsidian-image-toolkit",
   "obsidian-paste-image-rename",
-  "translucent-bg",
   "editing-toolbar",
   "enchanted-animations",
   "dataview",
@@ -19,8 +18,6 @@
   "obsidian-excalidraw-plugin",
   "quickadd",
   "simple-sticky-notes",
-  "torch-cursor",
-  "smooth-cursor",
   "obsidian-latex-suite",
   "terminal"
 ]
